@@ -120,6 +120,36 @@ A documentação prioriza a compreensão dos riscos e das medidas de proteção,
 - [GitHub — Documentação](https://docs.github.com/)
 - [DIO](https://www.dio.me/)
 
+- ## 📂 Documentação complementar
+
+Para aprofundar os conhecimentos desenvolvidos durante o projeto, foram elaborados documentos complementares:
+
+- [Análise de riscos e medidas de mitigação](docs/analise-de-riscos.md)
+- [Evidências do laboratório](images/README.md)
+
+A documentação apresenta os principais riscos associados à autenticação, medidas preventivas e a importância do gerenciamento de acessos privilegiados (PAM).
+
+## 📋 Resultados obtidos
+
+| Atividade | Resultado |
+|---|---|
+| Configuração das máquinas virtuais | Concluída |
+| Configuração da rede Host-Only | Concluída |
+| Configuração do adaptador NAT | Concluída |
+| Diagnóstico de problemas de DNS | Concluído |
+| Comunicação entre as máquinas | Validada com 0% de perda de pacotes |
+| Identificação de serviços com Nmap | Concluída |
+| Enumeração com Enum4linux | Concluída |
+| Estudo de ataques de força bruta | Conteúdo estudado |
+| Estudo de Password Spraying | Conteúdo estudado |
+| Análise de riscos e mitigação | Documentada |
+
+Os resultados demonstram a importância da investigação técnica, da configuração adequada do ambiente e da proteção dos mecanismos de autenticação.
+
+Os cenários de autenticação foram abordados como estudo educacional, sem declarar resultados de comprometimento de credenciais que não tenham sido comprovados.
+
+
+
 ---
 
 Projeto desenvolvido durante o Bootcamp Santander — Cibersegurança do Zero à Prática.

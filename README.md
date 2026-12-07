@@ -84,9 +84,27 @@ Uma das principais dificuldades encontradas foi a configuração de rede das má
 
 O projeto também reforçou a importância do gerenciamento seguro de credenciais e da proteção de acessos privilegiados em ambientes corporativos.
 
-## 📷 Evidências
 
-As capturas de tela do laboratório serão organizadas na pasta images, após revisão das informações sensíveis.
+## 📷 Evidências do laboratório
+
+### 1. Configuração do VirtualBox
+
+Configuração do adaptador Host-Only, permitindo a comunicação entre as máquinas virtuais do laboratório.
+
+![Configuração do VirtualBox](images/01%20%E2%80%94%20Configura%C3%A7%C3%A3o%20do%20VirtualBox.png)
+
+### 2. Configuração de rede
+
+Análise das interfaces e rotas de rede do Kali Linux para diagnosticar problemas de conectividade.
+
+![Configuração de rede](images/02%20%E2%80%94%20Configura%C3%A7%C3%A3o%20de%20rede.png)
+
+### 3. Testes de conectividade
+
+Verificação da comunicação de rede e do funcionamento da resolução de nomes DNS.
+
+![Teste de conectividade](images/03%20%E2%80%94%20Teste%20de%20conectividade.png)
+
 
 ## ⚖️ Considerações éticas
 

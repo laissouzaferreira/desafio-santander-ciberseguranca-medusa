@@ -125,15 +125,7 @@ Este projeto possui finalidade educacional e defensiva. Os exercícios locais fo
 
 A documentação prioriza a compreensão dos riscos e das medidas de proteção, sem divulgar credenciais ou procedimentos de comprometimento de sistemas.
 
-## 🔗 Referências
-
-- [Kali Linux](https://www.kali.org/)
-- [Nmap — Documentação Oficial](https://nmap.org/book/)
-- [DVWA](https://www.dvwa.co.uk/)
-- [GitHub — Documentação](https://docs.github.com/)
-- [DIO](https://www.dio.me/)
-
-- ## 📂 Documentação complementar
+- # 📂 Documentação complementar
 
 Para aprofundar os conhecimentos desenvolvidos durante o projeto, foram elaborados documentos complementares:
 
@@ -171,6 +163,15 @@ Durante as atividades, enfrentei dificuldades relacionadas à configuração do 
 Compreendi também a importância da proteção de credenciais, do monitoramento de acessos, da autenticação multifator e do gerenciamento de acessos privilegiados (PAM).
 
 Este projeto representa uma etapa importante no desenvolvimento das minhas competências em Segurança da Informação.
+
+## 🔗 Referências
+
+- [Kali Linux](https://www.kali.org/)
+- [Nmap — Documentação Oficial](https://nmap.org/book/)
+- [DVWA](https://www.dvwa.co.uk/)
+- [GitHub — Documentação](https://docs.github.com/)
+- [DIO](https://www.dio.me/)
+
 
 
 

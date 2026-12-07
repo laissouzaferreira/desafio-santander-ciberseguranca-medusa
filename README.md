@@ -162,6 +162,18 @@ Os resultados demonstram a importância da investigação técnica, da configura
 Os cenários de autenticação foram abordados como estudo educacional, sem declarar resultados de comprometimento de credenciais que não tenham sido comprovados.
 
 
+## 🏁 Conclusão
+
+O desenvolvimento deste projeto permitiu consolidar conhecimentos fundamentais de cibersegurança, especialmente nas áreas de redes, Linux, enumeração, segurança de autenticação e gerenciamento de riscos.
+
+Durante as atividades, enfrentei dificuldades relacionadas à configuração do ambiente virtual, conectividade e utilização de comandos Linux. A investigação desses problemas contribuiu para o desenvolvimento do meu raciocínio técnico e da minha capacidade de resolução de problemas.
+
+Compreendi também a importância da proteção de credenciais, do monitoramento de acessos, da autenticação multifator e do gerenciamento de acessos privilegiados (PAM).
+
+Este projeto representa uma etapa importante no desenvolvimento das minhas competências em Segurança da Informação.
+
+
+
 
 ---
 

@@ -105,6 +105,19 @@ Verificação da comunicação de rede e do funcionamento da resolução de nome
 
 ![Teste de conectividade](images/03%20%E2%80%94%20Teste%20de%20conectividade.png)
 
+### 4. Identificação de serviços com Nmap
+
+Identificação de portas abertas e serviços disponíveis no ambiente de laboratório. A atividade permitiu compreender a importância do inventário de serviços e da redução da superfície de ataque.
+
+![Identificação de serviços](images/04%20%E2%80%94%20Identifica%C3%A7%C3%A3o%20de%20servi%C3%A7os.png)
+
+### 5. Enumeração com Enum4linux
+
+Estudo da enumeração de informações em ambientes SMB, permitindo compreender os riscos associados à exposição de informações sobre usuários e grupos.
+
+![Enumeração](images/05%20%E2%80%94%20Enumera%C3%A7%C3%A3o.png)
+
+
 
 ## ⚖️ Considerações éticas
 

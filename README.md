@@ -1,2 +1,107 @@
-# desafio-santander-ciberseguranca-medusa
-Projeto do Bootcamp Santander de Cibersegurança, com análise de segurança de autenticação, documentação de laboratório e medidas de mitigação. 
+# 🔐 Segurança de Autenticação | Kali Linux e Medusa
+
+## 📌 Sobre o projeto
+
+Projeto desenvolvido como parte do Bootcamp Santander — Cibersegurança do Zero à Prática, disponibilizado pela plataforma DIO.
+
+Este projeto tem como objetivo compreender os riscos associados à autenticação, estudar diferentes tipos de ataques de força bruta e identificar medidas de prevenção aplicáveis a ambientes corporativos.
+
+## 🎯 Objetivos
+
+- Configurar um ambiente virtual de aprendizado.
+- Compreender os conceitos de varredura e enumeração.
+- Estudar os riscos associados à utilização de senhas fracas.
+- Compreender ataques de força bruta, Password Spraying e Credential Stuffing.
+- Identificar medidas de prevenção e mitigação.
+- Desenvolver competências em documentação técnica.
+
+## 🛠️ Ferramentas utilizadas e estudadas
+
+| Ferramenta | Finalidade |
+|---|---|
+| Oracle VirtualBox | Virtualização do ambiente |
+| Kali Linux | Análise de segurança |
+| Metasploitable 2 | Ambiente educacional vulnerável |
+| Nmap | Identificação de serviços |
+| Enum4linux | Enumeração de informações |
+| Medusa | Estudo de auditoria de autenticação |
+| DVWA | Estudo de segurança de aplicações web |
+| GitHub | Documentação do projeto |
+
+## 🖥️ Configuração do laboratório
+
+O ambiente foi configurado com duas máquinas virtuais, utilizando uma rede Host-Only para comunicação local.
+
+O Kali Linux também recebeu um adaptador NAT para acesso à internet, mantendo o Metasploitable restrito à rede do laboratório.
+
+## 🔎 Problemas encontrados e soluções
+
+Durante as atividades práticas, foram identificadas dificuldades relacionadas a:
+
+- Configuração dos adaptadores de rede.
+- Identificação dos endereços IP.
+- Ausência de rota padrão para a internet.
+- Resolução de nomes DNS.
+- Interfaces de rede desconectadas.
+- Sintaxe de comandos Linux.
+
+Após a investigação das configurações, foi possível restabelecer a conectividade do ambiente.
+
+O teste de comunicação entre as máquinas apresentou quatro pacotes enviados, quatro recebidos e nenhuma perda de pacotes.
+
+## 📊 Cenários estudados
+
+### 1. FTP — Força bruta
+
+Estudo dos riscos associados a tentativas repetidas de autenticação e utilização de credenciais fracas.
+
+### 2. DVWA — Autenticação Web
+
+Estudo das vulnerabilidades relacionadas a formulários de autenticação sem mecanismos adequados de proteção.
+
+### 3. SMB — Password Spraying
+
+Estudo dos conceitos de enumeração de usuários e grupos, autenticação e riscos relacionados à utilização de senhas comuns em ambientes corporativos.
+
+## 🛡️ Medidas de prevenção e mitigação
+
+| Risco | Medida de proteção |
+|---|---|
+| Senhas fracas | Políticas de senhas fortes e exclusivas |
+| Tentativas repetidas de login | Limitação de tentativas |
+| Credenciais comprometidas | Autenticação multifator |
+| Acessos indevidos | Princípio do menor privilégio |
+| Atividades suspeitas | Monitoramento de logs |
+| Serviços desatualizados | Gestão de atualizações |
+| Exposição de serviços | Segmentação de redes |
+| Credenciais privilegiadas | Gerenciamento seguro de acessos — PAM |
+
+## 📚 Aprendizados
+
+Durante o desenvolvimento deste projeto, aprofundei meus conhecimentos em Linux, redes de computadores, identificação de serviços, enumeração e segurança de autenticação.
+
+Uma das principais dificuldades encontradas foi a configuração de rede das máquinas virtuais. A resolução desses problemas permitiu desenvolver meu raciocínio investigativo e compreender melhor a importância da conectividade, do endereçamento IP e das rotas de rede.
+
+O projeto também reforçou a importância do gerenciamento seguro de credenciais e da proteção de acessos privilegiados em ambientes corporativos.
+
+## 📷 Evidências
+
+As capturas de tela do laboratório serão organizadas na pasta images, após revisão das informações sensíveis.
+
+## ⚖️ Considerações éticas
+
+Este projeto possui finalidade educacional e defensiva. Os exercícios locais foram desenvolvidos em um ambiente de laboratório destinado ao aprendizado.
+
+A documentação prioriza a compreensão dos riscos e das medidas de proteção, sem divulgar credenciais ou procedimentos de comprometimento de sistemas.
+
+## 🔗 Referências
+
+- [Kali Linux](https://www.kali.org/)
+- [Nmap — Documentação Oficial](https://nmap.org/book/)
+- [DVWA](https://www.dvwa.co.uk/)
+- [GitHub — Documentação](https://docs.github.com/)
+- [DIO](https://www.dio.me/)
+
+---
+
+Projeto desenvolvido durante o Bootcamp Santander — Cibersegurança do Zero à Prática.
